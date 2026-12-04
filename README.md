@@ -14,7 +14,9 @@ and that guide is below, under "How it was built".
 nothing is listening any more. Stages 1 to 7 were built and deployed, and the findings are in
 [the report](README_REPORT.md). Stages 8 to 10 are written up as exercises with tests, but they
 were never finished or deployed. Raw logs were never published, and they're deleted on the
-30-day schedule described under Stage 6.
+30-day schedule described under Stage 6. [Closing the project](docs/closeout.md) records the
+teardown: the cloud project deleted, every copy of the logs removed, and the keys revoked. The repo
+is archived and kept as a read-only record.
 
 - **5,527 connections** from 790 IP addresses in 186 hours, Nov 3 to Nov 10
 - **839 fake-shell sessions** and 3,784 commands
