@@ -1,5 +1,9 @@
 # Deploying to Google Cloud
 
+> **The project is finished, and nothing here is running.** These are the commands as they were
+> used from Nov 1 to Nov 22, 2026, kept as a record. To take everything down for good, follow
+> [Closing the project](../docs/closeout.md).
+
 **Kill switch.** This closes the port right away. Afterwards, set `expose_fake_login = false`
 in `terraform.tfvars`, or the next `terraform apply` opens it again.
 
